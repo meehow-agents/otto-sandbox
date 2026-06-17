@@ -13,3 +13,8 @@ def add(a, b):
 def subtract(a, b):
     """Return a minus b."""
     return a - b
+
+
+def power(base, exponent):
+    """Return base raised to exponent."""
+    return base ** exponent
