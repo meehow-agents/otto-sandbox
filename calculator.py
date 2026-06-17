@@ -13,3 +13,8 @@ def add(a, b):
 def subtract(a, b):
     """Return a minus b."""
     return a - b
+
+
+def multiply(a, b):
+    """Return a times b."""
+    return a * b
