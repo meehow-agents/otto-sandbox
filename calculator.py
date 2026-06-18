@@ -13,3 +13,13 @@ def add(a, b):
 def subtract(a, b):
     """Return a minus b."""
     return a - b
+
+
+def percentage(value, total):
+    """Return what percent value is of total.
+
+    For example, percentage(25, 200) == 12.5. Raises ValueError if total is 0.
+    """
+    if total == 0:
+        raise ValueError("total must not be zero")
+    return value / total * 100
