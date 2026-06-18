@@ -13,3 +13,13 @@ def add(a, b):
 def subtract(a, b):
     """Return a minus b."""
     return a - b
+
+
+def average(numbers):
+    """Return the arithmetic mean of a list of numbers.
+
+    Raises ValueError if the list is empty.
+    """
+    if not numbers:
+        raise ValueError("average() requires at least one number")
+    return sum(numbers) / len(numbers)
